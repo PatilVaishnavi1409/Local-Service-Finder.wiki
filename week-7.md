@@ -1,4 +1,4 @@
-**Week 7 (22/09/2025 – 04/10/2025): Implementation Phase – II**
+**Week 7 (22/09/2025 – 04/10/2025): Implementation Phase – II/Project Interaction-Demo with Guide**
 
 Activities:
 
