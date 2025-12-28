@@ -1,0 +1,3 @@
+Local Service Finder is a web-based application that helps users easily find reliable local service providers such as electricians, plumbers, carpenters, technicians, and tutors. Instead of depending on word-of-mouth or printed directories, users can search for services online based on category, location, experience, and ratings.
+
+The system is developed using PHP and MySQL to ensure secure and efficient data management. Service providers can register, create profiles, and list their services, while users benefit from accurate search results, smooth navigation, and a responsive design. This project improves access to trusted local professionals and supports the digital growth of local service providers.
